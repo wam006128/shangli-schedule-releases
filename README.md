@@ -9,10 +9,10 @@
 - 点选月历中的日期可查看当天安排，也可以从底部切换到周课表。向下滑动首页可打开「学院资讯」。
 - 需要从学校更新课表、成绩和考试时，打开左上角菜单中的「账号与同步」，按学校页面提示操作。断网时可继续查看已保存的资料。
 
-## 0.8.6 更新
+## 0.8.7 更新
 
-- **更新**　首页月历下只列所选日期的课程。PDF 预览可直接进入系统打印。
-- **修复**　改进 Word 预览、另存为，以及用其他应用打开或发送文件时的兼容性。
+- 侧边栏新增校园地图，支持查教学楼、缩放、在地图选点和输入经纬度。
+- 校园地点可离线搜索，OpenStreetMap 底图联网加载。
 
 ## 版本维护
 
@@ -24,6 +24,7 @@
 
 | 构建时间 | 版本 | 更新摘要 | 下载 |
 |---|---|---|---|
+| 2026-12-04 08:31 | [0.8.7](https://github.com/wam006128/shangli-schedule-releases/releases/tag/v0.8.7) | 新增应用内校园地图，支持浏览、搜索校区和教学楼、缩放及经纬度标记。 | [APK](https://github.com/wam006128/shangli-schedule-releases/releases/download/v0.8.7/shangli-schedule-0.8.7.apk) |
 | 2026-12-02 22:51 | [0.8.6](https://github.com/wam006128/shangli-schedule-releases/releases/tag/v0.8.6) | 首页改为只显示当天课表，修复 Word 预览及原件交接，PDF 可直接系统打印。 | [APK](https://github.com/wam006128/shangli-schedule-releases/releases/download/v0.8.6/shangli-schedule-0.8.6.apk) |
 | 2026-11-26 12:19 | [0.8.5](https://github.com/wam006128/shangli-schedule-releases/releases/tag/v0.8.5) | 新增 WeLink、校务门户、教室与研讨室预约、请假、校园卡和电子票据等官方入口。 | [APK](https://github.com/wam006128/shangli-schedule-releases/releases/download/v0.8.5/shangli-schedule-0.8.5.apk) |
 | 2026-11-26 12:04 | [0.8.4](https://github.com/wam006128/shangli-schedule-releases/releases/tag/v0.8.4) | 日程设置移到右上角，文件原版式预览与文件夹管理，新增学院师资与系统打开方式。 | [APK](https://github.com/wam006128/shangli-schedule-releases/releases/download/v0.8.4/shangli-schedule-0.8.4.apk) |
