@@ -9,11 +9,11 @@
 - 点选月历中的日期可查看当天安排，也可以从底部切换到周课表。向下滑动首页可打开「学院资讯」。
 - 需要从学校更新课表、成绩和考试时，打开左上角菜单中的「账号与同步」，按学校页面提示操作。断网时可继续查看已保存的资料。
 
-## 0.8.10 更新
+## 0.8.11 更新
 
-- 在 0.8.9.1 基础上合入 WeLink 修复，校园服务可分别请求打开「空教室」「消费码」「宿舍系统」。
-- 包含校园地图模拟位置与畅课数字码、雷达和二维码签到助手，两项功能独立使用。畅课具备同账号核对和官方考勤状态回读。
-- WeLink 内部页面及真实畅课业务仍待本人在官方客户端／页面联调，畅课助手要求 Android 9 或以上。
+- 检查现有功能，修复异常待办保护、学业状态筛选和页面重建后的状态恢复。
+- 沿用基础布局，精简重复编辑、另存、文章入口、授权按钮和提示。
+- 141 项离线回归与 4 项公开网络检查通过。真实账号认证、WeLink 与到梦空间个人业务仍需本人手机验证。
 
 ## 版本维护
 
@@ -25,6 +25,7 @@
 
 | 构建时间 | 版本 | 更新摘要 | 下载 |
 |---|---|---|---|
+| 2026-12-04 10:14 | [0.8.11](https://github.com/wam006128/shangli-schedule-releases/releases/tag/v0.8.11) | 检查现有功能，修复待办数据保护、学业筛选和页面恢复，按原布局精简重复操作。 | [APK](https://github.com/wam006128/shangli-schedule-releases/releases/download/v0.8.11/shangli-schedule-0.8.11.apk) |
 | 2026-12-04 09:44 | [0.8.10](https://github.com/wam006128/shangli-schedule-releases/releases/tag/v0.8.10) | 与 0.8.9.1 合并，修复 WeLink 消费码和空教室入口，新增宿舍系统直达。 | [APK](https://github.com/wam006128/shangli-schedule-releases/releases/download/v0.8.10/shangli-schedule-0.8.10.apk) |
 | 2026-12-04 09:36 | [0.8.9.1](https://github.com/wam006128/shangli-schedule-releases/releases/tag/v0.8.9.1) | 合并模拟位置和畅课三类签到助手，两项功能独立，加入账号一致性核对与官方状态回读。 | [APK](https://github.com/wam006128/shangli-schedule-releases/releases/download/v0.8.9.1/shangli-schedule-0.8.9.1.apk) |
 | 2026-12-04 09:09 | [0.8.8](https://github.com/wam006128/shangli-schedule-releases/releases/tag/v0.8.8) | 校园地图加入标准系统模拟定位，支持开始、更新及停止恢复，并优化窄屏状态显示。 | [APK](https://github.com/wam006128/shangli-schedule-releases/releases/download/v0.8.8/shangli-schedule-0.8.8.apk) |
