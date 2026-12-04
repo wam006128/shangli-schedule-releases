@@ -9,10 +9,11 @@
 - 点选月历中的日期可查看当天安排，也可以从底部切换到周课表。向下滑动首页可打开「学院资讯」。
 - 需要从学校更新课表、成绩和考试时，打开左上角菜单中的「账号与同步」，按学校页面提示操作。断网时可继续查看已保存的资料。
 
-## 0.8.8 更新
+## 0.8.9.1 更新
 
-- 校园地图增加系统模拟定位，支持开始、更新和停止，首次使用有设置指引。
-- 地图状态和来源分行显示，改善窄屏和大字体显示。
+- 合并校园地图模拟位置与畅课数字码、雷达和二维码签到助手，两项功能独立使用。
+- 畅课增加同账号核对和官方考勤状态回读，状态未确认时不会显示成功或自动重提。
+- 畅课需在官方页面本人认证，真实签到及服务器兼容仍待联调；该助手要求 Android 9 或以上。
 
 ## 版本维护
 
@@ -24,6 +25,7 @@
 
 | 构建时间 | 版本 | 更新摘要 | 下载 |
 |---|---|---|---|
+| 2026-12-04 09:36 | [0.8.9.1](https://github.com/wam006128/shangli-schedule-releases/releases/tag/v0.8.9.1) | 合并模拟位置和畅课三类签到助手，两项功能独立，加入账号一致性核对与官方状态回读。 | [APK](https://github.com/wam006128/shangli-schedule-releases/releases/download/v0.8.9.1/shangli-schedule-0.8.9.1.apk) |
 | 2026-12-04 09:09 | [0.8.8](https://github.com/wam006128/shangli-schedule-releases/releases/tag/v0.8.8) | 校园地图加入标准系统模拟定位，支持开始、更新及停止恢复，并优化窄屏状态显示。 | [APK](https://github.com/wam006128/shangli-schedule-releases/releases/download/v0.8.8/shangli-schedule-0.8.8.apk) |
 | 2026-12-04 08:31 | [0.8.7](https://github.com/wam006128/shangli-schedule-releases/releases/tag/v0.8.7) | 新增应用内校园地图，支持浏览、搜索校区和教学楼、缩放及经纬度标记。 | [APK](https://github.com/wam006128/shangli-schedule-releases/releases/download/v0.8.7/shangli-schedule-0.8.7.apk) |
 | 2026-12-02 22:51 | [0.8.6](https://github.com/wam006128/shangli-schedule-releases/releases/tag/v0.8.6) | 首页改为只显示当天课表，修复 Word 预览及原件交接，PDF 可直接系统打印。 | [APK](https://github.com/wam006128/shangli-schedule-releases/releases/download/v0.8.6/shangli-schedule-0.8.6.apk) |
